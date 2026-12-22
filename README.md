@@ -1,0 +1,1 @@
+# krutojigor02-afk.github.io
